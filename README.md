@@ -33,7 +33,7 @@
       <div>
         <h2>Domine o Free Fire com a sensibilidade ideal</h2>
         <p>Aprenda a ajustar o GG Mouse Pro para atingir a melhor precisão no Free Fire. O curso ensina passo a passo com treinos, configurações e planilhas.</p>
-        <a href="#comprar" class="btn">Comprar Agora — R$79</a>
+        <a href="#comprar" class="btn">Comprar Agora — R$3,99</a>
       </div>
       <div>
         <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?q=80&w=900&auto=format&fit=crop" alt="Curso GG Mouse Pro" style="width:100%;border-radius:10px"/>
